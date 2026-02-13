@@ -1,0 +1,30 @@
+{
+  "name": "smart-cost-tracker",
+  "version": "1.0.0",
+  "description": "智能记账PWA应用 - 自动分类、智能打标、每日回顾",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.0",
+    "papaparse": "^5.4.1",
+    "date-fns": "^3.2.0",
+    "recharts": "^2.10.3",
+    "idb": "^8.0.0",
+    "lucide-react": "^0.303.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@types/papaparse": "^5.3.14",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10",
+    "vite-plugin-pwa": "^0.17.4"
+  }
+}
